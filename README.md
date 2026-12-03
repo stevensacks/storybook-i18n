@@ -1,5 +1,7 @@
 # Storybook-i18n
 
+[![npm version](https://img.shields.io/npm/v/storybook-i18n)](https://www.npmjs.com/package/storybook-i18n) [![npm downloads](https://img.shields.io/npm/dm/storybook-i18n)](https://www.npmjs.com/package/storybook-i18n) [![license](https://img.shields.io/npm/l/storybook-i18n)](https://github.com/stevensacks/storybook-i18n/blob/main/LICENSE)
+
 A library for best-practice i18n addons in Storybook:
 
 - Easy-to-use locale configuration
@@ -8,15 +10,7 @@ A library for best-practice i18n addons in Storybook:
 
 ## Versions
 
-- 2.x is for Storybook `>=7.0.0`
-- 3.x is for Storybook `>=8.0.0`
-- 3.1.x is for Storybook `>=8.2.0`
-- 4.x is for Storybook `>=9.0.0`
-- 10.x is for Storybook `>=10.0.0`
-
-### Why jump from v4 to v10?
-
-To make it easier to align versions with Storybook, I am matching major versions of Storybook from now on.
+The major version of this addon matches the major version of Storybook: use 11.x with Storybook 11, 10.x with Storybook 10, and so on.
 
 ## Addon authors
 
