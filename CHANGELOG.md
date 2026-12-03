@@ -1,3 +1,21 @@
+# v11.0.0 (Thu Dec 03 2026)
+
+#### 💥 Breaking Change
+
+- feat!: bump major version for Storybook 11 peer dependency support [#35](https://github.com/stevensacks/storybook-i18n/pull/35) ([@stevensacks](https://github.com/stevensacks))
+
+#### 🐛 Bug Fix
+
+- fix: register the preview addon via definePreview (CSF Factories) [#38](https://github.com/stevensacks/storybook-i18n/pull/38) ([@stevensacks](https://github.com/stevensacks))
+- fix: replace removed tooltip components for Storybook 11 beta [#37](https://github.com/stevensacks/storybook-i18n/pull/37) ([@stevensacks](https://github.com/stevensacks))
+- chore: update to Storybook 11 beta [#36](https://github.com/stevensacks/storybook-i18n/pull/36) ([@stevensacks](https://github.com/stevensacks))
+
+#### Authors: 1
+
+- Steven Sacks ([@stevensacks](https://github.com/stevensacks))
+
+---
+
 # v10.1.2 (Tue Sep 15 2026)
 
 #### 🐛 Bug Fix
