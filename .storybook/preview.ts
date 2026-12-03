@@ -1,6 +1,8 @@
-import type {Preview} from '@storybook/react-vite';
+import {definePreview} from '@storybook/react-vite';
+import i18nAddon from '../src';
 
-const preview: Preview = {
+export default definePreview({
+    addons: [i18nAddon()],
     initialGlobals: {
         locale: 'en',
         locales: {
@@ -25,6 +27,4 @@ const preview: Preview = {
             },
         },
     },
-};
-
-export default preview;
+});
